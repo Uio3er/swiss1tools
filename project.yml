@@ -1,0 +1,23 @@
+name: SwissTool
+options:
+  bundleIdPrefix: com.uio3er
+  deploymentTarget:
+    iOS: "15.0"
+
+targets:
+  SwissTool:
+    type: application
+    platform: iOS
+    sources:
+      - path: Sources
+    settings:
+      base:
+        PRODUCT_NAME: SwissTool
+        PRODUCT_BUNDLE_IDENTIFIER: com.uio3er.swiss1tools
+        SWIFT_VERSION: "5.0"
+        SWIFT_OBJC_BRIDGING_HEADER: Sources/SwissBridge.h
+        ALWAYS_SEARCH_USER_PATHS: NO
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription: "Сохранение созданных градиентных обоев в Фото"
